@@ -1,0 +1,41 @@
+{
+  "name": "turna-klon-nuxt",
+  "private": true,
+  "type": "module",
+  "version": "1.0.0",
+  "description": "Turna arayüzünü örnek alan ders projesi (Nuxt 3 + TypeScript + Pinia + Express + Firebase)",
+  "scripts": {
+    "dev": "nuxt dev",
+    "api": "tsx server-api/index.ts",
+    "build": "nuxt build",
+    "generate": "node scripts/generate.mjs",
+    "preview": "nuxt preview",
+    "typecheck": "vue-tsc --noEmit -p tsconfig.json",
+    "postinstall": "nuxt prepare",
+    "test:api": "node scripts/test-api.mjs",
+    "data": "tsx scripts/generate-data.ts",
+    "check:layers": "node scripts/check-layers.mjs",
+    "seed:firebase": "tsx scripts/seed-firebase.ts",
+    "images": "node scripts/download-images.mjs"
+  },
+  "dependencies": {
+    "@fontsource-variable/figtree": "^5.3.1",
+    "@fontsource/nunito": "^5.3.1",
+    "@pinia/nuxt": "0.11.2",
+    "cors": "^2.8.5",
+    "express": "^5.1.0",
+    "firebase": "^11.10.0",
+    "nuxt": "3.21.11",
+    "pinia": "3.0.3",
+    "vue": "^3.5.13",
+    "vue-router": "^4.5.0"
+  },
+  "devDependencies": {
+    "@mdi/js": "^7.4.47",
+    "@types/cors": "^2.8.17",
+    "@types/express": "^5.0.0",
+    "tsx": "^4.19.0",
+    "typescript": "^5.7.0",
+    "vue-tsc": "^2.2.0"
+  }
+}
