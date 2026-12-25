@@ -1,0 +1,6 @@
+Bu klasördeki px-<numara>.jpg dosyaları Pexels fotoğraflarının yerel kopyalarıdır ve depoyla birlikte gelir.
+Site fotoğrafları ÖNCE bu klasörden yükler, bu yüzden sunum internetsiz yapılabilir.
+Veriye yeni fotoğraf eklenirse "npm run images" yalnızca eksik olanları indirir.
+Klasörde bir fotoğraf yoksa site onu internetten (Pexels) yüklemeyi dener; internet de yoksa renkli yedek zemin gösterilir.
+Fotoğraflar Pexels lisansıyla ücretsiz kullanılır (https://www.pexels.com/license/) ve fotoğrafçılarına aittir.
+turna/ klasöründeki kampanya, banner ve otel görselleri turna.com'a aittir; ödev belgesinin izin verdiği şekilde yalnızca eğitim amacıyla kullanılır.
