@@ -267,23 +267,14 @@ Bu projede kodun büyük kısmını bir yapay zeka kodlama ajanı (Anthropic Cla
 - **Ajanın hatası:** Test için açılan ikinci geliştirme sunucusu 3001 portuna yerleşip API'yi kısa süre gölgeledi (sayfalar 502 verdi). Kapatılınca düzeldi, taramalar tekrarlandı.
 - **Doğrulama:** typecheck, check:layers ve 350 adreslik bağlantı taraması hatasız; değişen akışlar demo modunda tarayıcıda denendi.
 
-### 44. Favoriler sayfası, örnek hesap kayıtları ve otobüs verisi (22.12.2026)
-- **İstenen:** Favoriler sayfasını turna.com düzenine getirmek; kart, alarm, puan hareketi ve doğrulama akışlarını çalışır yapmak; otobüs seferlerini çoğaltmak.
-- **Üretilen:** `FavoriteHotelCard`, `CodeVerifyModal`, `stores/demoAccount.ts` (tarayıcıda, üyeye özel saklanır; Firebase'e yazılmaz). Üst demo bandı kaldırıldı.
-- **Veri:** Üreticiye 190 sefer eklendi; 26 rotanın her birinde 8 sefer var (toplam 300 ürün). İlk 110 ürünün kimliği, fiyatı ve yorumları aynı kaldı; otellere birkaç örnek özellik (mavi bayrak, şarj istasyonu, servis) eklendi.
-- **Kurala uyum:** Yeni kart formu kart numarası, tarih ya da güvenlik kodu istemez; maskeli test numarası rastgele üretilir. Doğrulama kodu ekranda yazar, mesaj gönderilmez.
-- **Bulunan hata:** Otobüs rota sayfası 60'tan fazla seferde 502 veriyordu (`useDestinationProducts` ikinci istekte Nuxt bağlamını kaybediyordu); `runWithContext` ile düzeltildi.
-- **Sınır:** Karttaki "13 gece, 2 Yetişkin" sabit örnek süredir; toplam fiyat gecelik fiyattan hesaplanır.
-- **Doğrulama:** typecheck, check:layers, 540 adreslik bağlantı taraması, API testi ve üretim derlemesi; akışlar demo modunda tarayıcıda denendi. Firebase modunda denenmedi.
-
-### 45. Özel Kampanyalar sayfası (22.12.2026)
+### 44. Özel Kampanyalar sayfası (22.12.2026)
 - **İstenen:** turna.com'daki hesap içi "Özel Kampanyalar" ekranı ile genel `/kampanyalar` sayfasını çakışmadan hizalamak.
 - **Üretilen:** `pages/hesabim/promosyonlar.vue` ve `PromoTicketCard`. Hesap menüsü ve kullanıcı menüsü bu sayfaya, sol ikon şeridi ve footer genel sayfaya gider. Genel sayfa istenen düzende olduğu için değiştirilmedi.
 - **Uygula düğmesi:** Mevcut `cart.applyCoupon` işlevini çağırır; sepet boşsa kodu kopyalayıp ürün aramasına götürür. `stores/`, `services/` ve `server-api/` değişmedi.
 - **Sınır:** Örnek veride feribota özel kampanya yok; o filtrede yalnızca tüm ürünlerde geçerli olanlar görünür.
 - **Doğrulama:** typecheck, check:layers ve tarayıcı denemesi (filtreler, Uygula, Detaylar, mobil görünüm).
 
-### 46. Sol şeritte eSIM ve hesap menüsünde Çıkış Yap (22.12.2026)
+### 45. Sol şeritte eSIM ve hesap menüsünde Çıkış Yap (22.12.2026)
 - **Düzeltilen:** Sol ikon şeridi ve menü panelinde feribotun altında "Kart Puan" yerine eSIM var (turna.com'daki gibi). Hesap sayfalarının sol menüsüne "Çıkış Yap" eklendi; mevcut `useLogout` kullanılır.
 - **Eklenen:** `/esim` bilgi sayfası (SSG); paket satışı yoktur. Kart Puan sayfasına arama kutusundaki "Puan" sekmesi ve header'daki Puan penceresinden gidilir.
 - **Doğrulama:** typecheck, check:layers ve tarayıcı denemesi.
