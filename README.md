@@ -80,7 +80,7 @@ turna-nuxt/
 ├─ server-api/             # Express API: app.ts, routes/, lib/, data/*.json
 ├─ scripts/                # generate, check-layers, seed-firebase, test-api, download-images, generate-data
 ├─ firestore.rules · firebase.json · .env.example
-└─ AGENTS.md · AI-LOG.md · SAVUNMA-NOTLARI.md · kur.bat
+└─ AGENTS.md · AI-LOG.md · kur.bat
 ```
 
 ## Render modları
