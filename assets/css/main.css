@@ -1,0 +1,103 @@
+/* Tasarım belirteçleri (design tokens): renk, boşluk, gölge ve yazı tipi.
+   Atomlardan da önce gelen en temel katman. Kırılımlar: mobil < 768px, tablet 768-1199px, masaüstü >= 1200px. */
+:root {
+  --c-primary: #01007f;
+  --c-primary-dark: #000058;
+  --c-primary-light: #f2f2f9;
+  --c-purple: #55339e;
+  --c-purple-light: #eeecfb;
+  --c-success: #0f9d58;
+  --c-success-light: #e6f6ee;
+  --c-warning: #f59e0b;
+  --c-warning-light: #fff6e0;
+  --c-danger: #e5333f;
+  --c-danger-light: #fdecee;
+  --c-text: #1d1e20;
+  --c-text-soft: #585b5e;
+  --c-text-muted: #8a8d93;
+  --c-border: #e1e1ef;
+  --c-border-strong: #d0d0dc;
+  --c-bg: #ffffff;
+  --c-bg-soft: #f5f5f9;
+  --c-chip: #f5f6f7;
+  --radius-sm: 8px;
+  --radius: 10px;
+  --radius-lg: 10px;
+  --shadow-sm: 0 1px 3px rgba(20, 20, 60, 0.08);
+  --shadow: 0 6px 24px rgba(20, 20, 60, 0.08);
+  --shadow-lg: 0 16px 48px rgba(20, 20, 60, 0.16);
+  --font: 'Figtree Variable', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-logo: 'Nunito', var(--font);
+  --container: 1248px;
+  --gutter: 48px;
+  --section-gap: 72px;
+  --header-h: 93px;
+}
+@media (max-width: 1023px) { :root { --gutter: 24px; --section-gap: 56px; } }
+@media (max-width: 767px) { :root { --header-h: 64px; --gutter: 16px; --section-gap: 44px; } }
+
+*, *::before, *::after { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font);
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--c-text);
+  background: var(--c-bg);
+  -webkit-font-smoothing: antialiased;
+  /* turna.com kendi lisanslı yazı tipini (turnaFont) kullanır; dosyası kopyalanmaz. En yakın ücretsiz font Figtree'dir.
+     Metin genişlikleri ölçülerek eşitlendi: Figtree 400 kalınlıkta ~%1 geniş, 600 kalınlıkta ~%1 dar kalıyor. */
+  letter-spacing: -0.008em;
+}
+h1, h2, h3, h4, b, strong, th { letter-spacing: 0.01em; }
+a { color: inherit; text-decoration: none; }
+button, input, select, textarea { font: inherit; color: inherit; letter-spacing: inherit; }
+button { cursor: pointer; }
+img { max-width: 100%; display: block; }
+h1, h2, h3, h4, p { margin: 0; }
+h1, h2, h3, h4 { font-weight: 600; }
+ul, ol { margin: 0; padding: 0; list-style: none; }
+
+.container { width: 100%; max-width: calc(var(--container) + 2 * var(--gutter)); margin: 0 auto; padding: 0 var(--gutter); }
+.section { padding-block: 32px; }
+.section-title { font-size: 29px; line-height: 32px; font-weight: 600; margin-bottom: 24px; }
+@media (max-width: 767px) { .section { padding-block: 22px; } .section-title { font-size: 22px; line-height: 28px; margin-bottom: 16px; } }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+.muted { color: var(--c-text-muted); }
+
+.fade-enter-active, .fade-leave-active { transition: opacity 0.2s ease; }
+.fade-enter-from, .fade-leave-to { opacity: 0; }
+.drawer-left-enter-active, .drawer-left-leave-active,
+.drawer-right-enter-active, .drawer-right-leave-active { transition: transform 0.25s ease; }
+.drawer-left-enter-from, .drawer-left-leave-to { transform: translateX(-100%); }
+.drawer-right-enter-from, .drawer-right-leave-to { transform: translateX(100%); }
+.page-enter-active, .page-leave-active { transition: opacity 0.15s ease; }
+.page-enter-from, .page-leave-to { opacity: 0; }
+
+/* Hesabım sayfalarının ortak kart dili: başlık kartı (.acc__head, istenirse .acc__tabs) + içerik kartları (.acc__card) */
+.acc__head, .acc__card { background: #fff; border: 1px solid var(--c-border); border-radius: var(--radius); padding: 20px 24px; }
+.acc__head, .acc__card:not(:last-child) { margin-bottom: 16px; }
+.acc__head--row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.acc__head h1 { font-size: 18px; line-height: 26px; }
+.acc__head p { margin-top: 2px; font-size: 14px; }
+.acc__card h2 { font-size: 16px; line-height: 24px; }
+.acc__tabs { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; margin: 12px 0 -20px; }
+.acc__tabs > * { position: relative; display: grid; place-items: center; min-height: 48px; padding: 0 8px; border: 0; background: none; font-size: 15px; font-weight: 500; text-align: center; color: var(--c-text); }
+.acc__tabs > *:hover, .acc__tabs > .on { color: var(--c-primary); }
+.acc__tabs > .on::after { content: ''; position: absolute; left: 0; right: 0; bottom: 0; height: 2px; border-radius: 2px 2px 0 0; background: var(--c-primary); }
+.acc__list { display: grid; gap: 12px; }
+@media (max-width: 575px) { .acc__head, .acc__card { padding: 16px; } .acc__tabs { margin-bottom: -16px; } .acc__tabs > * { font-size: 14px; } }
+
+/* SVG ikonlar: BaseIcon ve ikonunu kendi çizen atomlar (atom başka atomu kullanmaz) */
+.icon { flex-shrink: 0; display: inline-block; vertical-align: middle; }
+
+/* Rezervasyon adımlarının ortak düzeni (/odeme, /odeme/ekstralar, /odeme/onay): içerik + 384px özet sütunu, beyaz kartlar */
+.co { display: grid; grid-template-columns: minmax(0, 1fr) 384px; gap: 24px; align-items: start; }
+.co__main { display: flex; flex-direction: column; gap: 16px; min-width: 0; }
+.co__card { position: relative; background: #fff; border: 1px solid var(--c-border); border-radius: 10px; padding: 24px; }
+.co__card h2 { font-size: 20px; line-height: 28px; font-weight: 600; }
+.co__tag { position: absolute; top: -1px; right: 24px; height: 24px; padding: 0 10px; border-radius: 0 0 6px 6px; background: var(--c-success); color: #fff; font-size: 12px; font-weight: 600; line-height: 24px; }
+.btn.co__back { min-width: 0 !important; }
+@media (max-width: 1023px) { .co { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 575px) { .btn.co__back { padding: 0 12px; } .co__back span { display: none; } }
