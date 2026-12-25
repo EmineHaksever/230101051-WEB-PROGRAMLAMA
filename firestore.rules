@@ -1,0 +1,43 @@
+rules_version = '2';
+// Turna Klon Firestore güvenlik kuralları: her kullanıcı yalnızca kendi verisini okur ve yazar.
+// Yorumlar herkese açık okunur, ama yalnızca sahibi ekler/siler.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() { return request.auth != null; }
+    function isOwner(uid) { return signedIn() && request.auth.uid == uid; }
+
+    // users/{uid}: profil
+    match /users/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+    // carts/{uid}: sepet
+    match /carts/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+    // favorites/{uid}: favori ürün kimlikleri
+    match /favorites/{uid} {
+      allow read, write: if isOwner(uid);
+    }
+    // addresses/{id}: userId alanı sahibini gösterir
+    match /addresses/{id} {
+      allow read, update, delete: if isOwner(resource.data.userId);
+      allow create: if isOwner(request.resource.data.userId);
+    }
+    // orders/{id}: sipariş oluşturulur, yalnızca durumu (iptal) değiştirilebilir, silinemez
+    match /orders/{id} {
+      allow read: if isOwner(resource.data.userId);
+      allow create: if isOwner(request.resource.data.userId) && request.resource.data.total is number;
+      allow update: if isOwner(resource.data.userId)
+        && request.resource.data.diff(resource.data).affectedKeys().hasOnly(['status']);
+      allow delete: if false;
+    }
+    // reviews/{id}: herkes okur, sahibi yazar
+    match /reviews/{id} {
+      allow read: if true;
+      allow create: if isOwner(request.resource.data.userId)
+        && request.resource.data.rating is int
+        && request.resource.data.rating >= 1 && request.resource.data.rating <= 5;
+      allow update, delete: if isOwner(resource.data.userId);
+    }
+  }
+}
