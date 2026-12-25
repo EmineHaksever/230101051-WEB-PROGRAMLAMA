@@ -1,0 +1,38 @@
+[
+  {
+    "code": "OTEL2500",
+    "kind": "amount",
+    "value": 2500,
+    "minTotal": 10000,
+    "type": "hotel"
+  },
+  {
+    "code": "ARAC40",
+    "kind": "percent",
+    "value": 40,
+    "minTotal": 0,
+    "maxDiscount": 2000,
+    "type": "car"
+  },
+  {
+    "code": "UCUS500",
+    "kind": "amount",
+    "value": 500,
+    "minTotal": 5000,
+    "type": "flight"
+  },
+  {
+    "code": "OTOBUS60",
+    "kind": "amount",
+    "value": 60,
+    "minTotal": 1200,
+    "type": "bus"
+  },
+  {
+    "code": "KLON100",
+    "kind": "amount",
+    "value": 100,
+    "minTotal": 1000,
+    "type": "all"
+  }
+]

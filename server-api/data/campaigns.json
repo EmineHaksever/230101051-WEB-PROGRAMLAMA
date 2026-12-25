@@ -1,0 +1,213 @@
+[
+  {
+    "slug": "yurt-ici-otel-2500",
+    "title": "Yurt İçi Otel Rezervasyonlarında 2500 TL İndirim",
+    "summary": "Türkiye'deki otellerde 2500 TL'ye varan sepet indirimi.",
+    "description": [
+      "OTEL2500 kodunu otel sepetinde kullanarak indirim kazanabilirsin.",
+      "İndirim, en az 10.000 TL tutarındaki yurt içi otel rezervasyonlarında geçerlidir."
+    ],
+    "type": "hotel",
+    "code": "OTEL2500",
+    "discountText": "2500 TL",
+    "color": "#0077b6",
+    "photo": 16574324,
+    "image": "/images/turna/campaigns/yurt-ici-otel.jpg",
+    "validUntil": "2027-03-31",
+    "terms": [
+      "En az sepet tutarı 10.000 TL'dir.",
+      "Kod üye başına bir kez kullanılır.",
+      "Bu bir demo kampanyadır, gerçek indirim sağlamaz."
+    ],
+    "categorySlug": "otel"
+  },
+  {
+    "slug": "arac-kiralamada-yuzde-40",
+    "title": "Araç Kiralamada %40'a Kadar İndirim",
+    "summary": "Seçili araç kiralama firmalarında yüzde 40'a varan indirim.",
+    "description": [
+      "ARAC40 kodu araç kiralama tutarında yüzde 40 indirim sağlar (en fazla 2.000 TL)."
+    ],
+    "type": "car",
+    "code": "ARAC40",
+    "discountText": "%40",
+    "color": "#ef476f",
+    "photo": 17612417,
+    "image": "/images/turna/campaigns/arac-40.jpg",
+    "validUntil": "2027-01-31",
+    "terms": [
+      "En fazla 2.000 TL indirim uygulanır.",
+      "Bu bir demo kampanyadır, gerçek indirim sağlamaz."
+    ],
+    "categorySlug": "arac-kiralama"
+  },
+  {
+    "slug": "yurt-disi-ucus-500",
+    "title": "Yurt Dışı Gidiş-Dönüş Biletlerinde 500 TL İndirim",
+    "summary": "Yurt dışı uçuşlarında sepet başına 500 TL indirim.",
+    "description": [
+      "UCUS500 kodunu yurt dışı uçuş sepetinde kullanabilirsin.",
+      "En az 5.000 TL tutarındaki sepetlerde geçerlidir."
+    ],
+    "type": "flight",
+    "code": "UCUS500",
+    "discountText": "500 TL",
+    "color": "#1d3f8f",
+    "photo": 38150772,
+    "image": "/images/turna/campaigns/yurt-disi-ucus-500.webp",
+    "validUntil": "2027-02-28",
+    "terms": [
+      "En az sepet tutarı 5.000 TL'dir.",
+      "Bu bir demo kampanyadır, gerçek indirim sağlamaz."
+    ],
+    "categorySlug": "yurt-disi-ucuslar"
+  },
+  {
+    "slug": "termal-hafta-sonu",
+    "title": "Termal Otellerde 2500 TL'ye Varan İndirim",
+    "summary": "Kaplıca otellerinde kış boyunca indirimli fiyatlar.",
+    "description": [
+      "Termal otellerde listelenen fiyatlar kampanya fiyatıdır; ayrıca kod gerekmez."
+    ],
+    "type": "hotel",
+    "discountText": "2500 TL'ye varan",
+    "color": "#2a9d8f",
+    "photo": 32473828,
+    "image": "/images/turna/campaigns/termal-otel.jpg",
+    "validUntil": "2027-02-28",
+    "terms": [
+      "Kampanya fiyatları ürün sayfasında gösterilir.",
+      "Bu bir demo kampanyadır, gerçek indirim sağlamaz."
+    ],
+    "categorySlug": "termal-oteller"
+  },
+  {
+    "slug": "erken-rezervasyon-otel",
+    "title": "Erken Rezervasyon Otellerinde %50'ye Varan İndirim",
+    "summary": "Yaz tatilini şimdiden planlayanlara seçili otellerde indirimli fiyatlar.",
+    "description": [
+      "Erken rezervasyon fiyatları otel kartında üstü çizili eski fiyatla gösterilir; ayrıca kod gerekmez."
+    ],
+    "type": "hotel",
+    "discountText": "%50'ye varan",
+    "color": "#0c4a8f",
+    "photo": 9119785,
+    "image": "/images/turna/campaigns/erken-rezervasyon-otel.jpg",
+    "validUntil": "2027-04-30",
+    "terms": [
+      "İndirim oranı otele göre değişir.",
+      "Bu bir demo kampanyadır, gerçek indirim sağlamaz."
+    ],
+    "categorySlug": "her-sey-dahil-oteller"
+  },
+  {
+    "slug": "otobus-60-tl",
+    "title": "1200 TL ve Üzeri Otobüs Biletlerinde 60 TL İndirim",
+    "summary": "Otobüs sepetinde 1200 TL ve üzeri alışverişe 60 TL indirim.",
+    "description": [
+      "OTOBUS60 koduyla otobüs biletlerinde 60 TL indirim kazanırsın.",
+      "En az 1.200 TL tutarındaki sepetlerde kullanılabilir."
+    ],
+    "type": "bus",
+    "code": "OTOBUS60",
+    "discountText": "60 TL",
+    "color": "#e63946",
+    "photo": 16962781,
+    "image": "/images/turna/campaigns/otobus-60.jpg",
+    "validUntil": "2027-03-31",
+    "terms": [
+      "En az sepet tutarı 1.200 TL'dir.",
+      "Bu bir demo kampanyadır, gerçek indirim sağlamaz."
+    ],
+    "categorySlug": "otobus-bileti"
+  },
+  {
+    "slug": "yurt-disi-ucus-200",
+    "title": "Yurt Dışı Uçuşlarında 200 TL İndirim",
+    "summary": "Tek yön yurt dışı biletlerinde sepet başına 200 TL indirim.",
+    "description": [
+      "Kampanya fiyatı ödeme adımında sepete yansır (demo)."
+    ],
+    "type": "flight",
+    "discountText": "200 TL",
+    "color": "#1d3f8f",
+    "photo": 38150772,
+    "image": "/images/turna/campaigns/yurt-disi-ucus-200.webp",
+    "validUntil": "2027-02-28",
+    "terms": [
+      "Bu bir demo kampanyadır, gerçek indirim sağlamaz."
+    ],
+    "categorySlug": "yurt-disi-ucuslar"
+  },
+  {
+    "slug": "yurt-ici-ucus-250",
+    "title": "Yurt İçi Gidiş-Dönüş Biletlerinde 250 TL İndirim",
+    "summary": "Yurt içi gidiş-dönüş uçuşlarında sepet başına 250 TL indirim.",
+    "description": [
+      "Kampanya fiyatı ödeme adımında sepete yansır (demo)."
+    ],
+    "type": "flight",
+    "discountText": "250 TL",
+    "color": "#5b3cc4",
+    "photo": 5511881,
+    "image": "/images/turna/campaigns/yurt-ici-ucus-250.webp",
+    "validUntil": "2027-03-31",
+    "terms": [
+      "Bu bir demo kampanyadır, gerçek indirim sağlamaz."
+    ],
+    "categorySlug": "yurt-ici-ucuslar"
+  },
+  {
+    "slug": "yurt-ici-ucus-100",
+    "title": "Yurt İçi Uçuşlarında 100 TL İndirim",
+    "summary": "Tek yön yurt içi biletlerinde sepet başına 100 TL indirim.",
+    "description": [
+      "Kampanya fiyatı ödeme adımında sepete yansır (demo)."
+    ],
+    "type": "flight",
+    "discountText": "100 TL",
+    "color": "#5b3cc4",
+    "photo": 5511881,
+    "image": "/images/turna/campaigns/yurt-ici-ucus-100.webp",
+    "validUntil": "2027-03-31",
+    "terms": [
+      "Bu bir demo kampanyadır, gerçek indirim sağlamaz."
+    ],
+    "categorySlug": "yurt-ici-ucuslar"
+  },
+  {
+    "slug": "klon-hosgeldin-100",
+    "title": "Tüm Ürünlerde 100 TL Hoş Geldin İndirimi",
+    "summary": "Ürün fark etmeksizin ilk alışverişte 100 TL indirim.",
+    "description": [
+      "KLON100 kodu her ürün türünde geçerlidir.",
+      "En az 1.000 TL tutarındaki sepetlerde kullanılabilir."
+    ],
+    "type": "all",
+    "code": "KLON100",
+    "discountText": "100 TL",
+    "color": "#0c0a7d",
+    "photo": 9129698,
+    "validUntil": "2027-06-30",
+    "terms": [
+      "En az sepet tutarı 1.000 TL'dir.",
+      "Bu bir demo kampanyadır, gerçek indirim sağlamaz."
+    ]
+  },
+  {
+    "slug": "son-dakika-firsatlari",
+    "title": "Son Dakika Fırsatları",
+    "summary": "Yakın tarihli seferlerde ve otellerde indirimli fiyatlar.",
+    "description": [
+      "\"Son dakika\" etiketli ürünler bu sayfada toplanır. İndirimli fiyat ürün kartında üstü çizili eski fiyatla gösterilir."
+    ],
+    "type": "all",
+    "discountText": "Son dakika",
+    "color": "#f28c00",
+    "photo": 29428400,
+    "validUntil": "2027-01-31",
+    "terms": [
+      "Fiyatlar örnek veridir."
+    ]
+  }
+]

@@ -1,0 +1,62 @@
+[
+  {
+    "id": "b-1",
+    "placement": "home-hero",
+    "title": "Kışın Güneşe Kaç",
+    "text": "Antalya ve Dalaman uçuşlarında uygun fiyatlar.",
+    "ctaLabel": "Uçuşları Gör",
+    "ctaTo": "/kategori/yurt-ici-ucuslar",
+    "photo": 22921961,
+    "color": "#0c0a7d"
+  },
+  {
+    "id": "b-2",
+    "placement": "home-hero",
+    "title": "Kapadokya'da Mağara Otelleri",
+    "text": "Balon manzaralı butik otellerde konakla.",
+    "ctaLabel": "Otellere Bak",
+    "ctaTo": "/kategori/butik-oteller",
+    "photo": 13344615,
+    "color": "#a0522d"
+  },
+  {
+    "id": "b-3",
+    "placement": "home-hero",
+    "title": "Adalara Feribotla Geç",
+    "text": "Çeşme ile Sakız Adası arasında yolculuk.",
+    "ctaLabel": "Seferleri Gör",
+    "ctaTo": "/kategori/yunan-adalari",
+    "photo": 1010657,
+    "color": "#005f73"
+  },
+  {
+    "id": "b-4",
+    "placement": "home-hero",
+    "title": "Termal Otellerde Hafta Sonu",
+    "text": "Kış boyunca kaplıca otellerinde özel fiyatlar.",
+    "ctaLabel": "Kampanyayı İncele",
+    "ctaTo": "/kampanyalar/termal-hafta-sonu",
+    "photo": 32473828,
+    "color": "#2a9d8f"
+  },
+  {
+    "id": "b-5",
+    "placement": "home-strip",
+    "title": "Yurt Dışı Uçuşlarında 500 TL İndirim",
+    "text": "UCUS500 koduyla yurt dışı gidiş-dönüş biletlerinde indirim (demo).",
+    "ctaLabel": "Kampanyayı İncele",
+    "ctaTo": "/kampanyalar/yurt-disi-ucus-500",
+    "photo": 36052981,
+    "color": "#5b3cc4"
+  },
+  {
+    "id": "b-6",
+    "placement": "listing",
+    "title": "Araç Kiralamada %40 İndirim",
+    "text": "ARAC40 kodunu ödeme adımında kullan.",
+    "ctaLabel": "Detaylar",
+    "ctaTo": "/kampanyalar/arac-kiralamada-yuzde-40",
+    "photo": 17612417,
+    "color": "#ef476f"
+  }
+]
