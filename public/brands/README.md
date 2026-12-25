@@ -1,0 +1,30 @@
+Logo dosyalarını `<slug>.png` adıyla buraya koyun
+
+- turk-hava-yollari
+- pegasus
+- ajet
+- sunexpress
+- rixos
+- hilton
+- wyndham
+- kempinski
+- swissotel
+- bagimsiz-oteller
+- pamukkale-turizm
+- metro-turizm
+- kamil-koc
+- nilufer-turizm
+- varan-turizm
+- efe-tur
+- avis
+- budget
+- garenta
+- enterprise
+- europcar
+- ido
+- budo
+- gestas
+- erturk-lines
+- titanic-hotels
+- the-marmara
+- liberty-hotels
