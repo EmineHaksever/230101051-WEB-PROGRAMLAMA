@@ -1,0 +1,79 @@
+[
+  {
+    "slug": "istanbul",
+    "name": "İstanbul",
+    "photo": 28764621,
+    "description": "Tarihi yarımada, Boğaz ve iki kıtaya yayılan semtler.",
+    "productCount": 56
+  },
+  {
+    "slug": "antalya",
+    "name": "Antalya",
+    "photo": 22921961,
+    "description": "Uzun plajlar, antik kentler ve her şey dahil oteller.",
+    "productCount": 35
+  },
+  {
+    "slug": "kapadokya",
+    "name": "Kapadokya",
+    "photo": 10244848,
+    "description": "Peri bacaları, mağara oteller ve sabah balon turları.",
+    "productCount": 15
+  },
+  {
+    "slug": "bodrum",
+    "name": "Bodrum",
+    "photo": 34342668,
+    "description": "Koyları, marinası ve beyaz evleriyle Ege'nin ünlü tatil yeri.",
+    "productCount": 15
+  },
+  {
+    "slug": "fethiye",
+    "name": "Fethiye",
+    "photo": 38451492,
+    "description": "Ölüdeniz, yamaç paraşütü ve Likya Yolu.",
+    "productCount": 16
+  },
+  {
+    "slug": "marmaris",
+    "name": "Marmaris",
+    "photo": 8922613,
+    "description": "Çam ormanlarıyla çevrili koylar ve tekne turları.",
+    "productCount": 6
+  },
+  {
+    "slug": "pamukkale",
+    "name": "Pamukkale",
+    "photo": 32473828,
+    "description": "Beyaz travertenler ve termal kaynaklar.",
+    "productCount": 2
+  },
+  {
+    "slug": "izmir",
+    "name": "İzmir",
+    "photo": 27419734,
+    "description": "Kordon, Kemeraltı ve yakın sahil kasabaları.",
+    "productCount": 29
+  },
+  {
+    "slug": "ankara",
+    "name": "Ankara",
+    "photo": 29043804,
+    "description": "Müzeleri, Anıtkabir ve canlı şehir hayatı.",
+    "productCount": 28
+  },
+  {
+    "slug": "trabzon",
+    "name": "Trabzon",
+    "photo": 18754594,
+    "description": "Yaylalar, Uzungöl ve Sümela yolu.",
+    "productCount": 17
+  },
+  {
+    "slug": "mardin",
+    "name": "Mardin",
+    "photo": 8301941,
+    "description": "Taş evler, dar sokaklar ve Mezopotamya manzarası.",
+    "productCount": 0
+  }
+]

@@ -1,0 +1,157 @@
+[
+  {
+    "slug": "ucak-bileti",
+    "name": "Uçak Bileti",
+    "type": "flight",
+    "icon": "plane",
+    "description": "İç ve dış hat uçuşlarını karşılaştır, sana uyan tarifeyi seç.",
+    "photo": 9129698,
+    "productCount": 32
+  },
+  {
+    "slug": "otel",
+    "name": "Otel",
+    "type": "hotel",
+    "icon": "bed",
+    "description": "Deniz kenarından şehir merkezine, her bütçeye uygun konaklama.",
+    "photo": 16574324,
+    "productCount": 38
+  },
+  {
+    "slug": "otobus-bileti",
+    "name": "Otobüs Bileti",
+    "type": "bus",
+    "icon": "bus",
+    "description": "Şehirler arası otobüs seferleri ve koltuk seçenekleri.",
+    "photo": 40919466,
+    "productCount": 208
+  },
+  {
+    "slug": "arac-kiralama",
+    "name": "Araç Kiralama",
+    "type": "car",
+    "icon": "car",
+    "description": "Havalimanı ve şehir ofislerinden günlük araç kiralama.",
+    "photo": 17612417,
+    "productCount": 12
+  },
+  {
+    "slug": "feribot-bileti",
+    "name": "Feribot Bileti",
+    "type": "ferry",
+    "icon": "ship",
+    "description": "Ege adaları ve Marmara hatlarında feribot seferleri.",
+    "photo": 18175885,
+    "productCount": 10
+  },
+  {
+    "slug": "yurt-ici-ucuslar",
+    "name": "Yurt İçi Uçuşlar",
+    "type": "flight",
+    "parentSlug": "ucak-bileti",
+    "icon": "plane",
+    "description": "Türkiye içindeki şehirler arası uçuşlar.",
+    "photo": 36052981,
+    "productCount": 22
+  },
+  {
+    "slug": "yurt-disi-ucuslar",
+    "name": "Yurt Dışı Uçuşlar",
+    "type": "flight",
+    "parentSlug": "ucak-bileti",
+    "icon": "takeoff",
+    "description": "Avrupa, Orta Doğu ve KKTC uçuşları.",
+    "photo": 5511881,
+    "productCount": 10
+  },
+  {
+    "slug": "denize-sifir-oteller",
+    "name": "Denize Sıfır Oteller",
+    "type": "hotel",
+    "parentSlug": "otel",
+    "icon": "beach",
+    "description": "Plajına adım atarak ulaşabileceğin oteller.",
+    "photo": 36477914,
+    "productCount": 17
+  },
+  {
+    "slug": "her-sey-dahil-oteller",
+    "name": "Her Şey Dahil Oteller",
+    "type": "hotel",
+    "parentSlug": "otel",
+    "icon": "pool",
+    "description": "Yemek ve içecekleri fiyata dahil tatil otelleri.",
+    "photo": 9119785,
+    "productCount": 23
+  },
+  {
+    "slug": "butik-oteller",
+    "name": "Butik Oteller",
+    "type": "hotel",
+    "parentSlug": "otel",
+    "icon": "home",
+    "description": "Az odalı, kendine has dekorasyonlu oteller.",
+    "photo": 10244848,
+    "productCount": 11
+  },
+  {
+    "slug": "termal-oteller",
+    "name": "Termal Oteller",
+    "type": "hotel",
+    "parentSlug": "otel",
+    "icon": "spa",
+    "description": "Kaplıca suyu ve spa olanaklı oteller.",
+    "photo": 32473828,
+    "productCount": 2
+  },
+  {
+    "slug": "sehir-otelleri",
+    "name": "Şehir Otelleri",
+    "type": "hotel",
+    "parentSlug": "otel",
+    "icon": "city",
+    "description": "İş ve kısa şehir gezileri için merkezi oteller.",
+    "photo": 20577783,
+    "productCount": 8
+  },
+  {
+    "slug": "gece-seferleri",
+    "name": "Gece Seferleri",
+    "type": "bus",
+    "parentSlug": "otobus-bileti",
+    "icon": "bus",
+    "description": "Akşam yola çıkıp sabah varan otobüs seferleri.",
+    "photo": 16962781,
+    "productCount": 11
+  },
+  {
+    "slug": "ekonomik-araclar",
+    "name": "Ekonomik Araçlar",
+    "type": "car",
+    "parentSlug": "arac-kiralama",
+    "icon": "car",
+    "description": "Düşük yakıt tüketimli, şehir içine uygun araçlar.",
+    "photo": 31086901,
+    "productCount": 8
+  },
+  {
+    "slug": "suv-ve-genis-araclar",
+    "name": "SUV ve Geniş Araçlar",
+    "type": "car",
+    "parentSlug": "arac-kiralama",
+    "icon": "car",
+    "description": "Kalabalık aileler ve uzun yol için geniş araçlar.",
+    "photo": 39211565,
+    "productCount": 4
+  },
+  {
+    "slug": "yunan-adalari",
+    "name": "Yunan Adaları Feribotları",
+    "type": "ferry",
+    "parentSlug": "feribot-bileti",
+    "icon": "ship",
+    "description": "Çeşme ile Sakız Adası arasındaki seferler.",
+    "photo": 1010657,
+    "productCount": 2
+  }
+]

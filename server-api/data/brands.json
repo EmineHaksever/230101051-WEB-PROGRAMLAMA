@@ -1,0 +1,282 @@
+[
+  {
+    "slug": "turk-hava-yollari",
+    "name": "Türk Hava Yolları",
+    "type": "flight",
+    "code": "TK",
+    "color": "#c8102e",
+    "description": "Geniş iç ve dış hat ağıyla bilinen havayolu. Örnek veride tam hizmetli tarife paketleriyle yer alır.",
+    "rating": 4.6,
+    "productCount": 7
+  },
+  {
+    "slug": "pegasus",
+    "name": "Pegasus",
+    "type": "flight",
+    "code": "PC",
+    "color": "#f5a300",
+    "description": "Uygun fiyatlı uçuşlarıyla öne çıkan havayolu. Bagaj ve koltuk seçimi pakete göre değişir.",
+    "rating": 4.2,
+    "productCount": 9
+  },
+  {
+    "slug": "ajet",
+    "name": "AJet",
+    "type": "flight",
+    "code": "VF",
+    "color": "#1d3f8f",
+    "description": "İç hatlarda sık seferli, ekonomik tarifeli havayolu.",
+    "rating": 4.3,
+    "productCount": 6
+  },
+  {
+    "slug": "sunexpress",
+    "name": "SunExpress",
+    "type": "flight",
+    "code": "XQ",
+    "color": "#f28c00",
+    "description": "Tatil bölgelerine ve Avrupa şehirlerine uçan havayolu.",
+    "rating": 4.4,
+    "productCount": 10
+  },
+  {
+    "slug": "rixos",
+    "name": "Rixos",
+    "type": "hotel",
+    "code": "RX",
+    "color": "#96733e",
+    "description": "Antalya ve Ege kıyılarında tatil otelleri işletir.",
+    "rating": 4.2,
+    "productCount": 4
+  },
+  {
+    "slug": "hilton",
+    "name": "Hilton",
+    "type": "hotel",
+    "code": "HI",
+    "color": "#002f61",
+    "description": "Şehir otelleri ve tatil tesisleriyle Türkiye’de hizmet verir.",
+    "rating": 4.3,
+    "productCount": 3
+  },
+  {
+    "slug": "wyndham",
+    "name": "Wyndham",
+    "type": "hotel",
+    "code": "WY",
+    "color": "#00549f",
+    "description": "Türkiye’de farklı markalar altında konaklama seçenekleri sunar.",
+    "rating": 4.4,
+    "productCount": 1
+  },
+  {
+    "slug": "kempinski",
+    "name": "Kempinski",
+    "type": "hotel",
+    "code": "KE",
+    "color": "#5a4632",
+    "description": "İstanbul ve Bodrum’da lüks otelleri bulunan zincir.",
+    "rating": 4.7,
+    "productCount": 2
+  },
+  {
+    "slug": "swissotel",
+    "name": "Swissôtel",
+    "type": "hotel",
+    "code": "SW",
+    "color": "#b12232",
+    "description": "İstanbul ve Bodrum dahil çeşitli merkezlerde otelleri bulunur.",
+    "rating": 4.6,
+    "productCount": 2
+  },
+  {
+    "slug": "bagimsiz-oteller",
+    "name": "Bağımsız Oteller",
+    "type": "hotel",
+    "code": "BO",
+    "color": "#276958",
+    "description": "Katalogda ayrı bir zincir altında listelenmeyen tesisler.",
+    "rating": 4.7,
+    "productCount": 23
+  },
+  {
+    "slug": "pamukkale-turizm",
+    "name": "Pamukkale Turizm",
+    "type": "bus",
+    "code": "PT",
+    "color": "#da1429",
+    "description": "Ege şehirlerini diğer bölgelerle bağlayan otobüs seferleri sunar.",
+    "rating": 4.2,
+    "productCount": 37
+  },
+  {
+    "slug": "metro-turizm",
+    "name": "Metro Turizm",
+    "type": "bus",
+    "code": "MT",
+    "color": "#183e90",
+    "description": "Türkiye genelinde şehirler arası yolcu taşır.",
+    "rating": 4.3,
+    "productCount": 37
+  },
+  {
+    "slug": "kamil-koc",
+    "name": "Kamil Koç",
+    "type": "bus",
+    "code": "KK",
+    "color": "#064788",
+    "description": "Büyükşehirler ve ilçeler arasında otobüs seferleri düzenler.",
+    "rating": 4.4,
+    "productCount": 38
+  },
+  {
+    "slug": "nilufer-turizm",
+    "name": "Nilüfer Turizm",
+    "type": "bus",
+    "code": "NT",
+    "color": "#174a89",
+    "description": "Bursa bağlantılı hatlarda şehirler arası yolcu taşır.",
+    "rating": 4.5,
+    "productCount": 32
+  },
+  {
+    "slug": "varan-turizm",
+    "name": "Varan Turizm",
+    "type": "bus",
+    "code": "VT",
+    "color": "#18365b",
+    "description": "İstanbul ve Ankara dahil büyükşehirler arasında sefer düzenler.",
+    "rating": 4.6,
+    "productCount": 32
+  },
+  {
+    "slug": "efe-tur",
+    "name": "Efe Tur",
+    "type": "bus",
+    "code": "ET",
+    "color": "#007d55",
+    "description": "Kocaeli bağlantılı şehirler arası otobüs seferleri sunar.",
+    "rating": 4.7,
+    "productCount": 32
+  },
+  {
+    "slug": "avis",
+    "name": "Avis",
+    "type": "car",
+    "code": "AV",
+    "color": "#d4002a",
+    "description": "Şehir ve havalimanı ofislerinde araç kiralama hizmeti sunar.",
+    "rating": 4.2,
+    "productCount": 3
+  },
+  {
+    "slug": "budget",
+    "name": "Budget",
+    "type": "car",
+    "code": "BU",
+    "color": "#ed6500",
+    "description": "Türkiye’de günlük araç kiralama seçenekleri sunar.",
+    "rating": 4.3,
+    "productCount": 3
+  },
+  {
+    "slug": "garenta",
+    "name": "Garenta",
+    "type": "car",
+    "code": "GA",
+    "color": "#ee681e",
+    "description": "Havalimanları ve şehir merkezlerinde kiralık araç sağlar.",
+    "rating": 4.4,
+    "productCount": 2
+  },
+  {
+    "slug": "enterprise",
+    "name": "Enterprise",
+    "type": "car",
+    "code": "EN",
+    "color": "#006747",
+    "description": "Farklı sınıflarda binek araç kiralama hizmeti verir.",
+    "rating": 4.5,
+    "productCount": 2
+  },
+  {
+    "slug": "europcar",
+    "name": "Europcar",
+    "type": "car",
+    "code": "EC",
+    "color": "#007c44",
+    "description": "Türkiye’deki ofislerinden kiralık araç teslimi yapar.",
+    "rating": 4.6,
+    "productCount": 2
+  },
+  {
+    "slug": "ido",
+    "name": "İDO",
+    "type": "ferry",
+    "code": "İDO",
+    "color": "#0067ac",
+    "description": "Marmara Denizi’nde yolcu ve araç taşır.",
+    "rating": 4.7,
+    "productCount": 3
+  },
+  {
+    "slug": "budo",
+    "name": "BUDO",
+    "type": "ferry",
+    "code": "BU",
+    "color": "#004985",
+    "description": "İstanbul ile Mudanya arasında deniz otobüsü seferleri düzenler.",
+    "rating": 4.2,
+    "productCount": 2
+  },
+  {
+    "slug": "gestas",
+    "name": "GESTAŞ",
+    "type": "ferry",
+    "code": "GS",
+    "color": "#005594",
+    "description": "Çanakkale Boğazı ve ada hatlarında feribot işletir.",
+    "rating": 4.3,
+    "productCount": 3
+  },
+  {
+    "slug": "erturk-lines",
+    "name": "Ertürk Lines",
+    "type": "ferry",
+    "code": "EL",
+    "color": "#005c99",
+    "description": "Çeşme ile Sakız Adası arasında sefer düzenler.",
+    "rating": 4.4,
+    "productCount": 2
+  },
+  {
+    "slug": "titanic-hotels",
+    "name": "Titanic Hotels",
+    "type": "hotel",
+    "code": "TH",
+    "color": "#14335c",
+    "description": "Antalya ve Bodrum’da tatil tesisleri bulunur.",
+    "rating": 4.5,
+    "productCount": 1
+  },
+  {
+    "slug": "the-marmara",
+    "name": "The Marmara",
+    "type": "hotel",
+    "code": "TM",
+    "color": "#af3427",
+    "description": "Şehir ve tatil otelleri işletir.",
+    "rating": 4.4,
+    "productCount": 1
+  },
+  {
+    "slug": "liberty-hotels",
+    "name": "Liberty Hotels",
+    "type": "hotel",
+    "code": "LH",
+    "color": "#007778",
+    "description": "Fethiye kıyılarında konaklama hizmeti sunar.",
+    "rating": 4.6,
+    "productCount": 1
+  }
+]
